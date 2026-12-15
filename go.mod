@@ -4,5 +4,5 @@ go 1.26.0
 
 require (
 	go.yaml.in/yaml/v4 v4.0.0
-	golang.org/x/crypto/x509roots/fallback v0.0.0-20261215124029-e051483b303a
+	golang.org/x/crypto/x509roots/fallback v0.0.0-20261215175312-e3d827ec6894
 )
