@@ -1,5 +1,32 @@
 # Changelog
 
+## [3.0.0](https://github.com/Faustvii/agent-tools/compare/v2.0.0...v3.0.0) (2026-12-24)
+
+
+### ⚠ BREAKING CHANGES
+
+* **github-release:** Update release Faustvii/agent-tools to v2 ([#52](https://github.com/Faustvii/agent-tools/issues/52))
+
+### Bug Fixes
+
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (168022f ➔ d9f41be) ([#63](https://github.com/Faustvii/agent-tools/issues/63)) ([d32fb8d](https://github.com/Faustvii/agent-tools/commit/d32fb8d1674eb8222e90b627f3d67ee0b336c2cf))
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (24b8683 ➔ 643afe5) ([#78](https://github.com/Faustvii/agent-tools/issues/78)) ([9547019](https://github.com/Faustvii/agent-tools/commit/9547019c0a2855df2dc33ea4616dae99b25d5743))
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (4677eb4 ➔ 9fdfd38) ([#80](https://github.com/Faustvii/agent-tools/issues/80)) ([c5d9ffc](https://github.com/Faustvii/agent-tools/commit/c5d9ffc484b1fbbf65ee0330810e2e99f0a251e2))
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (4dc4fb5 ➔ 168022f) ([#60](https://github.com/Faustvii/agent-tools/issues/60)) ([96831f7](https://github.com/Faustvii/agent-tools/commit/96831f7691667634fc7438465dd34a306d38544d))
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (643afe5 ➔ 4677eb4) ([#79](https://github.com/Faustvii/agent-tools/issues/79)) ([048d965](https://github.com/Faustvii/agent-tools/commit/048d9655da9165294df701686e4cdb1807f573d0))
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (6c21c58 ➔ 4dc4fb5) ([#57](https://github.com/Faustvii/agent-tools/issues/57)) ([41634f5](https://github.com/Faustvii/agent-tools/commit/41634f5e8ac69c6e56e58c110505425c4fc715f2))
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (6ecee10 ➔ e051483) ([#73](https://github.com/Faustvii/agent-tools/issues/73)) ([3247bcd](https://github.com/Faustvii/agent-tools/commit/3247bcd37933f04b69229dc53881727b3ab88bf4))
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (7390709 ➔ 6c21c58) ([#56](https://github.com/Faustvii/agent-tools/issues/56)) ([d81a2eb](https://github.com/Faustvii/agent-tools/commit/d81a2eb2e7f8991b831bf0c2b9fc779afe7cd470))
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (988db5b ➔ f33c338) ([#68](https://github.com/Faustvii/agent-tools/issues/68)) ([2e7a028](https://github.com/Faustvii/agent-tools/commit/2e7a028b78bff525655ab91e4f544d6dfb71d22e))
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (e051483 ➔ e3d827e) ([#74](https://github.com/Faustvii/agent-tools/issues/74)) ([4bc44d9](https://github.com/Faustvii/agent-tools/commit/4bc44d91d405e62fb45fc2baf73482557d8c6037))
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (e3d827e ➔ 24b8683) ([#76](https://github.com/Faustvii/agent-tools/issues/76)) ([86bbcf8](https://github.com/Faustvii/agent-tools/commit/86bbcf81baa3a410cb9470bbeea8d89d310f7485))
+* **deps:** update golang.org/x/crypto/x509roots/fallback digest (f33c338 ➔ 6ecee10) ([#70](https://github.com/Faustvii/agent-tools/issues/70)) ([415f265](https://github.com/Faustvii/agent-tools/commit/415f2656898547e63bed3a834223917042d3a07f))
+
+
+### Miscellaneous Chores
+
+* **github-release:** Update release Faustvii/agent-tools to v2 ([#52](https://github.com/Faustvii/agent-tools/issues/52)) ([018748e](https://github.com/Faustvii/agent-tools/commit/018748e33ab2e24a9391f94fb42ccf6a5b6453b8))
+
 ## [2.0.0](https://github.com/Faustvii/agent-tools/compare/v1.1.1...v2.0.0) (2026-11-18)
 
 
