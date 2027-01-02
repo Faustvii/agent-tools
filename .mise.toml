@@ -3,7 +3,7 @@
 go = "1.27.5"
 "aqua:goreleaser/goreleaser" = "2.20.4"
 "aqua:rhysd/actionlint" = "1.7.12"
-"aqua:koalaman/shellcheck" = "0.11.0"
+"aqua:koalaman/shellcheck" = "0.12.0"
 
 [tasks.lint]
 description = "Vet the Go code and lint the workflows"
